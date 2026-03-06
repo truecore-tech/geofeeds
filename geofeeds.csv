@@ -1,0 +1,7 @@
+# prefix,country,region,city,postal_code
+130.78.240.1/32,DE,DE-HE,Frankfurt,
+130.78.240.2/32,NL,NL-NH,Amsterdam,
+130.78.240.0/24,DE,DE-BY,Regensburg,
+2001:67c:2d08::1/128,DE,DE-HE,Frankfurt,
+2001:67c:2d08::2/128,NL,NL-NH,Amsterdam,
+2001:67c:2d08::/48,DE,DE-BY,Regensburg,
